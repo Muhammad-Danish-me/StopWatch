@@ -31,13 +31,14 @@
 .stop-watch .timer {
   display: flex;
   justify-content: center;
-  gap: 20px;
+  gap: 25px;
   flex-wrap: wrap;
 }
 .stop-watch .timer .value {
   text-align: center;
   font-size: 4.8em;
   padding: 14px 35px;
+  /* width: 100%; */
 }
 .stop-watch .buttons {
   display: flex;
