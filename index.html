@@ -16,25 +16,25 @@
         <div class="timer">
           <!-- minutes -->
           <div class="minutes">
-            <h2 class="value">00</h2>
+            <h2 class="value" id="minutes">00</h2>
             <p>Minutes</p>
           </div>
           <!-- Seconds -->
           <div class="seconds">
-            <h2 class="value">00</h2>
+            <h2 class="value" id="seconds">00</h2>
             <p>Seconds</p>
           </div>
           <!-- Milliseconds -->
           <div class="millisecond">
-            <h2 class="value">00</h2>
+            <h2 class="value" id="millisecond">00</h2>
             <p>Milliseonds</p>
           </div>
         </div>
         <!-- Buttons -->
         <div class="buttons">
-          <button class="start-btn btn">Start</button>
-          <button class="stop-btn btn">Stop</button>
-          <button class="reset-btn btn">Reset</button>
+          <button class="start-btn btn" onclick="startBtn()">Start</button>
+          <button class="stop-btn btn" onclick="stopBtn()" >Stop</button>
+          <button class="reset-btn btn" onclick="reset()">Reset</button>
         </div>
       </div>
       <!-- Watch End -->
